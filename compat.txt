@@ -16,3 +16,4 @@
 سوكت شحن | Xiaomi 9a = Redmi 10A = A1 | -
 آيسي شحن | Samsung A125F | SM5714
 آيسي شحن | Samsung A02 | SM5714
+آيسي شحن | Samsung A127F | SM5714
