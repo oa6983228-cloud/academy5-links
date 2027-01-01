@@ -12,4 +12,4 @@
 !باغة | Samsung C55 5G | -
 كونفرت شاشة | Samsung A12 = Samsung A13 = Samsung A15 = Samsung A24 = Samsung A54 = Samsung A55 | -
 كونفرت شحن | Samsung A05 = Oppo A15 = Samsung A05S | -
-سوكت شحن | Infinix X656 = X680 | -
+سوكت شحن | Infinix X656 = X680 = Infinix X650C | -
